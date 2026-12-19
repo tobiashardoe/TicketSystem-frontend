@@ -1,0 +1,146 @@
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.backLink {
+  color: #415fb9;
+  text-decoration: none;
+  font-size: 15px;
+  margin: 40px 20px;
+}
+
+.editTicket {
+  display: block;
+  background-color: white;
+  color: #415fb9;
+  border: 1px solid #415fb9;
+  padding: 8px 30px;
+  text-decoration: none;
+  border-radius: 2px;
+  width: fit-content;
+  margin-left: auto;
+  font-size: 25px;
+  transition: 0.3s;
+}
+
+.editTicket:hover {
+  background-color: #415fb9;
+  color: white;
+}
+
+.deleteTicket {
+  display: block;
+  background-color: white;
+  color: #950002;
+  border: 1px solid #950002;
+  padding: 13px 30px;
+  text-decoration: none;
+  border-radius: 2px;
+  width: fit-content;
+  font-size: 25px;
+  transition: 0.3s;
+}
+
+.deleteTicket:hover {
+  background-color: #950002;
+  color: white;
+  cursor: pointer;
+}
+
+.ticketInfo {
+  margin: 10px 60px;
+  font-family: inherit;
+  font-size: 18px;
+}
+
+.ticketInfo h1 {
+  font-size: 40px;
+  margin: 0;
+}
+
+.ticketInfo h2 {
+  font-size: 25px;
+}
+
+.data {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 17px;
+}
+
+.description {
+  margin-top: 50px;
+}
+
+.description p {
+  padding-bottom: 10px;
+}
+
+.comments {
+  margin-top: 50px;
+}
+
+.makeComment {
+  margin-top: 50px;
+}
+
+.closeTicket {
+  display: block;
+  margin-left: auto;
+  margin-top: 12px;
+  font: inherit;
+  background-color: white;
+  color: #415fb9;
+  border: 1px solid #415fb9;
+  padding: 10px 29px;
+  border-radius: 2px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.closeTicket:hover {
+  background-color: #d9d9d9;
+  color: #415fb9;
+}
+
+@media (max-width: 768px) {
+  .ticketInfo {
+    margin: 10px 0;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+
+  .ticketInfo h1 {
+    width: 100%;
+    font-size: 28px;
+  }
+
+  .row {
+    flex-wrap: wrap;
+  }
+
+  .data {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .editTicket,
+  .deleteTicket {
+    font-size: 20px;
+    padding: 8px 20px;
+    margin-left: 0;
+  }
+}

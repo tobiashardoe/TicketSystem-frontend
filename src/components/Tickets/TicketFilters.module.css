@@ -1,0 +1,40 @@
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 24px;
+}
+
+.filters input,
+.filters select {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #2e2e2e;
+  border-radius: 2px;
+  background-color: white;
+  color: #2e2e2e;
+}
+
+.filters select:hover {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: row;
+    gap: 6px;
+    align-items: stretch;
+    margin: 20px 0;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .filters input,
+  .filters select {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    font-size: 12px;
+    padding: 8px 4px;
+  }
+}

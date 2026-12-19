@@ -1,0 +1,37 @@
+.commentForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.commentForm textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid #5f5f5f;
+  border-radius: 2px;
+  resize: vertical;
+}
+
+.commentForm button {
+  align-self: flex-end;
+  padding: 10px 20px;
+  font: inherit;
+  font-size: 15px;
+  background-color: #415fb9;
+  color: white;
+  border: 1px solid #415fb9;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.commentForm button:hover {
+  background-color: #2e4a8c;
+  border-color: #2e4a8c;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}

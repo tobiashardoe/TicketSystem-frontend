@@ -1,0 +1,27 @@
+.profile {
+  margin: 10px 60px;
+  font-size: 18px;
+}
+
+.info {
+  max-width: 600px;
+  padding: 24px;
+  border: 1px solid #5f5f5f;
+  border-radius: 2px;
+  background-color: white;
+}
+
+.info p {
+  border-bottom: 1px solid;
+  padding-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+  .profile {
+    margin: 10px 0;
+  }
+
+  .info {
+    padding: 16px;
+  }
+}

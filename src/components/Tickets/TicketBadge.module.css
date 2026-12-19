@@ -1,0 +1,57 @@
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.open {
+  background-color: #a6bcff5e;
+  color: #000897;
+}
+
+.inProgress {
+  background-color: #ffbc405e;
+  color: #767000;
+}
+
+.closed {
+  background-color: #cdcdcd5e;
+  color: #4b4b4b;
+}
+
+.high {
+  background-color: #ff383b5e;
+  color: #950002;
+}
+
+.medium {
+  background-color: #ffda965e;
+  color: #6c6600;
+}
+
+.low {
+  background-color: #cdcdcd5e;
+  color: #4b4b4b;
+}
+
+.roleBadge {
+  display: inline-block;
+  padding: 2px 12px;
+  margin-left: 12px;
+  border-radius: 2px;
+  font-size: 14px;
+  background-color: #cdcdcd;
+  color: #4b4b4b;
+}
+
+.supportBadge {
+  background-color: #a6bcff5e;
+  color: #000897;
+}
+
+.adminBadge {
+  background-color: #ff383b5e;
+  color: #950002;
+}

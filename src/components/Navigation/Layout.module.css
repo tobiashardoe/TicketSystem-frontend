@@ -1,0 +1,44 @@
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-areas:
+    "navbar navbar"
+    "sidebar main"
+    "footer footer";
+  min-height: 100vh;
+  grid-template-rows: auto 1fr auto;
+}
+
+.main {
+  grid-area: main;
+  padding: 24px;
+}
+
+.layout > header {
+  grid-area: navbar;
+}
+
+.layout > aside {
+  grid-area: sidebar;
+}
+
+.layout > footer {
+  grid-area: footer;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "navbar"
+      "main"
+      "footer";
+    grid-template-rows: auto 1fr auto;
+    min-width: 0;
+  }
+
+  .main {
+    padding: 24px;
+    min-width: 0;
+  }
+}

@@ -1,0 +1,81 @@
+.navbar {
+  padding: 16px 24px;
+  background-color: #415fb9;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  margin-right: auto;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar p {
+  margin: 0;
+}
+
+.navbar button {
+  font: inherit;
+  color: white;
+  background-color: transparent;
+  border: 1px solid white;
+  padding: 8px 16px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  background-color: white;
+  color: #415fb9;
+}
+
+.navbar .menuButton {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .navbar .menuButton {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background-color: transparent;
+    border: none;
+    padding: 8px;
+  }
+
+  .bar {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background-color: white;
+  }
+
+  .navbar .menuButton:hover {
+    background-color: transparent;
+  }
+
+  .navbar button {
+    font-size: 14px;
+    padding: 6px 10px;
+    white-space: nowrap;
+  }
+
+  .navbar p {
+    display: none;
+  }
+}
