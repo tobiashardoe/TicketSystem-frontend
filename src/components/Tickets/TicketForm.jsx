@@ -76,7 +76,6 @@ export default function TicketForm() {
           id="description"
           value={ticket.description}
           onChange={onChange}
-          label="Describe your issue"
         />
         <label htmlFor="priority">Priority</label>
         <select id="priority" value={ticket.priority} onChange={onChange}>

@@ -24,7 +24,6 @@ export default function RegistrationForm({
       setError("Password must be at least 8 characters long");
       return;
     }
-    setError("");
     onRegister(credentials.name, credentials.email, credentials.password)
       .then(() => {
         setCredentials(init);

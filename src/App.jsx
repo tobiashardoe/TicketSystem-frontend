@@ -49,7 +49,7 @@ function App() {
           loggedIn ? (
             <Layout user={user} loggedIn={loggedIn} logout={logout} />
           ) : (
-            <LogIn login={login} signup={signup} />
+            <LogIn login={login} />
           )
         }
       >
